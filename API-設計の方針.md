@@ -1,4 +1,4 @@
-## Restful な方針で設計する
+## RESTful な方針で設計する
 
 * 動作は HTTP Verbs で区別
     * 参考: https://developer.github.com/v3/#http-verbs
