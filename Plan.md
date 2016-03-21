@@ -1,7 +1,3 @@
-TBD
-
----
-
 # BitKids の企画書
 
 ---
@@ -18,7 +14,7 @@ https://github.com/BitKids
 
 オンラインで質問して解決できるようにする
 
-(問題提起は和泉田さんのPDF)
+(問題提起は和泉田さんの[PDF](https://dl.dropboxusercontent.com/u/333136/BitKids.pdf))
 
 ---
 
